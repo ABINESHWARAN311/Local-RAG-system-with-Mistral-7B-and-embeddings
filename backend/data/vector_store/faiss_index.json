@@ -1,0 +1,1064 @@
+{
+  "0": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 0,
+    "chunk_size": 445,
+    "text": "--- Page 1 ---\nReceived14August2024,accepted25September2024,dateofpublication3October2024,dateofcurrentversion15October2024.\nDigitalObjectIdentifier10.1109/ACCESS.2024.3473743\nJoint Speech-Text Embeddings for Multitask\nSpeech Processing\nMICHAELGIANGONZALES 1,(Member,IEEE),PETERCORCORAN 2,(Fellow,IEEE),\nNAOMIHARTE3,ANDMICHAELSCHUKAT1,(Member,IEEE)\n1SchoolofComputerScience,CollegeofScienceandEngineering,UniversityofGalway,Galway,H91TK33Ireland"
+  },
+  "1": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 1,
+    "chunk_size": 472,
+    "text": "2DepartmentofElectronicEngineering,CollegeofScienceandEngineering,UniversityofGalway,Galway,H91TK33Ireland\n3SchoolofEngineering,TrinityCollegeDublin,Dublin2,D02PN40Ireland\nCorrespondingauthor:MichaelGianGonzales(M.Gonzales1@universityofgalway.ie)\nThisworkwassupportedbytheScienceFoundationIrelandCentreforResearchTraininginDigitally-EnhancedReality(d-real)under\nGrant18/CRT/6224.\nABSTRACT Devices that use speech as the communication medium between human and computer have"
+  },
+  "2": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 2,
+    "chunk_size": 399,
+    "text": "beenemergingforthepastfewyears.ThetechnologiesbehindthisinterfacearecalledAutomaticSpeech\nRecognition (ASR) and Text-to-Speech (TTS). The two are distinct fields in speech signal processing\nthat have independently made great strides in recent years. This paper proposes an architecture that takes\nadvantage of the two modalities present in ASR and TTS, speech and text, while simultaneously training"
+  },
+  "3": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 3,
+    "chunk_size": 458,
+    "text": "three tasks, adding speaker recognition to the underlying ASR and TTS tasks. This architecture not only\nreducesthememoryfootprintrequiredtorunalltasks,butalsohasperformancecomparabletosingle-task\nmodels.ThedatasetusedtotrainandevaluatethemodelistheCSTRVCTKCorpus.Resultsshowa97.64%\naccuracyinthespeakerrecognitiontask,wordandcharactererrorratesof18.18%and7.95%fortheASR\ntask,amelcepstraldistortionof4.31andtwopredictedMOSof2.98and3.28fortheTTStask.Whilevoice"
+  },
+  "4": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 4,
+    "chunk_size": 473,
+    "text": "conversionisnotpartofthetrainingtasks,thearchitectureiscapableofdoingthisandwasevaluatedtohave\n5.22,2.98,and2.73formelcepstraldistortionandpredictedMOS,respectively.\nINDEX TERMS Automatic speech recognition, joint speech-text, text-to-speech, speaker recognition,\nspeechprocessing,voiceconversion.\nI. INTRODUCTION ASRandTTSaretwodistinctfieldsinspeechprocessing\nEmergingsmartdevices,suchassmartspeakers,phones,and research. In recent years, ASR has made significant strides"
+  },
+  "5": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 5,
+    "chunk_size": 449,
+    "text": "tablets,oftenusespeechasthecommunicationmediumwith through self-supervised pre-training [3], [4], [5], [6], [7].\ntheusers.Somecompaniesarestartingtouseconversational These methods can learn meaningful representations of\nAI agents in their hotlines for customer service, replacing speechevenwithoutlabelsandarethereforereadilyapplica-\nthe traditional interactive voice response systems [1], [2]. bletounlabelledorlow-resourcesettings.Anotherapproach,"
+  },
+  "6": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 6,
+    "chunk_size": 443,
+    "text": "The underlying technologies that enable the use of speech using large amounts of internet audio to generalize to any\nbetween human and computer communications are called dataset without fine-tuning, was explored in Whisper [7],\nautomatic speech recognition (ASR) and text-to-speech which is also a multi-task model. TTS is often divided\n(TTS). These systems work in conjunction with natural intotwostages:featuregenerationandwaveformsynthesis."
+  },
+  "7": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 7,
+    "chunk_size": 422,
+    "text": "language processing (NLP) to analyze the user\u2019s intent and Feature generation is where the text is transformed to\nformulate a response, thereby completing the structure of a intermediate features, such as spectrograms, and waveform\nconversationalAIagent. synthesis is where the intermediate features are finally\ntransformedintoaudio.Recentapproachestakeadvantageof\nattention-based[8],[9],[10]orflow-basedarchitectures[11],"
+  },
+  "8": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 8,
+    "chunk_size": 379,
+    "text": "The associate editor coordinating the review of this manuscript and [12] to generate mel spectrograms. Vocoders based on\napprovingitforpublicationwasLinWang . Generative Adversarial Networks (GAN) are then used for\n2024TheAuthors.ThisworkislicensedunderaCreativeCommonsAttribution4.0License.\nVOLUME12,2024 Formoreinformation,seehttps://creativecommons.org/licenses/by/4.0/ 145955"
+  },
+  "9": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 9,
+    "chunk_size": 497,
+    "text": "--- Page 2 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nthe final audio synthesis [13], [14], [15], [16]. While ASR Joint training of ASR and TTS is mainly influenced by\nandTTSareoftendevelopedindependently,therearestudies thespeechchainmechanismofhumancommunication[33].\nexploring simultaneous and closed-loop setup training of An earlier work by Karita et al. [18] used ASR, TTS, and\nboth[17],[18],[19],[20]. autoencoders with inter-domain loss between speech and"
+  },
+  "10": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 10,
+    "chunk_size": 463,
+    "text": "Since speech and text are almost always used together in text for semi-supervised multitask training. Another similar\na system, it seems intuitive to explore a line of work that approach is explored by Ren et al. [19] where denoising\nfocuses on leveraging knowledge from the two modalities. autoencoders are used without explicit need for speech and\nThe acoustics from speech and the semantics from text can text feature matching. A fully closed-loop speech chain"
+  },
+  "11": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 11,
+    "chunk_size": 445,
+    "text": "be combined by developing a joint embedding space for mechanism was developed in Tjandra et al. work [17]\nbothmodalities[21].Thesejointembeddingspacesareused leveraging both paired and unpaired speech and text data.\nin various cases such as speech translation (ST), semantic In Hori et al. work [34], the cycle-consistency method was\nmatching, and spoken language understanding (SLU) [22], proposed to improve the ASR performance while utilizing"
+  },
+  "12": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 12,
+    "chunk_size": 486,
+    "text": "[23],[24],[25],[26]. atext-to-speech-similarsetupforreconstruction.Aworkby\nThe remainder of this paper is organized as follows: Makishimaetal.[20]improvesuponthecycle-consistency-\nSectionIIdiscussestherecentadvancesinjointspeech-text basedtrainingtodevelopnotonlytheASRmodelbutalsofor\nembeddingsandASR-TTSjointtraining,SectionsIIIandIV theTTSperformance.Amorerecentworkwaspresentedin\ndescribethefullmodelarchitectureandexperimentalsetup, VoxtLM[35]whereaunifieddecoder-onlylanguagemodel"
+  },
+  "13": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 13,
+    "chunk_size": 424,
+    "text": "Section V provides the results and analysis in each tasks, was used to integrate text and speech for four tasks: speech\nandfinally,SectionVIpresentstheconclusionsandpossible recognition, speech synthesis, text generation, and speech\nfuturedirectionstoextendthisresearch. continuation.\nThis paper presents a proof-of-concept architecture that\nII. REVIEWOFRELATEDLITERATURE takesadvantageofthejointspeech-textembeddingspacefor"
+  },
+  "14": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 14,
+    "chunk_size": 419,
+    "text": "The two main concepts in this study are joint speech-text threespeechprocessingtasks:speakerrecognition;ASR;and\nembeddingspaceandASR-TTSjointtraining. TTS.Thisinvestigatesthefeasibilityofsimultaneoustraining\nThe main purpose of unifying the embedding space using a shared encoder for the speech and text modalities,\nbetweenspeechandtextistotakeadvantageoftheknowledge anddistinctdecodersforeachtask.Whileotherpriorworks"
+  },
+  "15": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 15,
+    "chunk_size": 439,
+    "text": "contained in each modality. In Chung et al.\u2019s work [22], only aim to bring speech and text closer in the feature\nanunsupervisedframeworktoalignspeechandtextembed- space through alignment or distance minimization [21],\nding spaces through adversarial training was proposed. [22], [23], the proposed architecture follows the shared\nTheycomparedtheproposedunsupervisedframeworktoits encoder setup [27], [30], [31], [32] because the goal is to"
+  },
+  "16": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 16,
+    "chunk_size": 446,
+    "text": "supervised alignment counterpart and achieved comparable have the same feature representation regardless of the input\nresultsinspokenwordclassificationandtranslation.AnSLU modality. For the joint training, the architecture employs\nmodelbasedonacombinationofpretrainedASRandnatural a simple multi-task setting to avoid too much interference\nlanguage understanding (NLU) was presented by Denisov or dependency between the tasks. The main motivation"
+  },
+  "17": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 17,
+    "chunk_size": 446,
+    "text": "and Vu [23]. A teacher-student framework was used to for developing this is to minimize the memory footprint\nminimize the distance between speech and text features. required to run each task, thus making it a viable option\nXSTNet [25] uses modality and language indicators for for deployment to low-resource and memory-constrained\nspeech and text inputs before feeding the embeddings to devices. Additionally, the setup of the architecture yields"
+  },
+  "18": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 18,
+    "chunk_size": 480,
+    "text": "a shared transformer encoder for speech-to-text translation information-richfeatureswhichcanbereadilyusedforother\ntask.FAT-MLM[26]isasingleencoder-decoderframework tasks,suchasvoiceconversion.Sampleoutputsareavailable\nwhich accepts speech and text inputs through concatena- inaGitHubrepository1 whilethecodeandcheckpointswill\ntion. Another teacher-student framework was presented in bereleaseduponthepublicationofthearticle.\nHuzaifah and Kukanov work [21] which uses a pre-trained"
+  },
+  "19": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 19,
+    "chunk_size": 400,
+    "text": "language model as the defined space. SLAM [27] uses III. MODELARCHITECTURE\ninitial and shared conformer encoders for speech and text The voice-based conversational AI found in devices such\nmodalities on self-supervised learning objectives for text as smart speakers commonly consist of ASR for the\n(BERT[28])andspeech(w2v-BERT[29]).MAESTRO[30] speech input, NLP for the language analysis and response"
+  },
+  "20": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 20,
+    "chunk_size": 395,
+    "text": "usesaself-supervisedtrainingmethod,sequencealignment, formulation,andTTSforthespeechoutput.Thismodelonly\nduration prediction, and embedding-matching using aligned focuses on the ASR and TTS, with an addition of speaker\nmasked-language model loss, to unify the speech and text recognition.\nrepresentation space for ASR and ST tasks. Virtuoso [31] The entire model is composed of a speech encoder,"
+  },
+  "21": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 21,
+    "chunk_size": 480,
+    "text": "extends this framework for the TTS task. In Gonzales et al. text encoder, alignment encoder, duration predictor, shared\nwork [32], pre-trained models are used for initial embed- encoder, speaker recognition, token decoder, and mel spec-\nding extraction before modality matching, and a mutual trogram decoder. Figures 1 and 2 show the model and data\ninformation estimator to explicitly disentangle speaker and\nnon-speakerinformation. 1https://github.com/C3Imaging/joint-speech-text"
+  },
+  "22": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 22,
+    "chunk_size": 20,
+    "text": "145956 VOLUME12,2024"
+  },
+  "23": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 23,
+    "chunk_size": 458,
+    "text": "--- Page 3 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nFIGURE1. ModelArchitecture:TrainingSetup.Pairedspeechandtextinputsenterthemodelthroughtheirrespectivemodalityencoders.Theencoded\nspeechinputgoesthroughthespeakerrecognitionmoduleforthefirsttask.Thesameencodedspeechalsogoesthroughthesharedencoderandto\nthetokendecoderfortheASRtask.Ontheotherhand,theencodedtextarefirstalignedandresampledtomatchtheencodedspeech\u2019sduration,"
+  },
+  "24": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 24,
+    "chunk_size": 412,
+    "text": "beforeenteringthesharedencoder.Afterwards,itentersthemelspectrogramdecoderfortheTTStask.Thesharedencoderoutputsoftheencoded\nspeechandtextarematchedthroughthemodalitymatchingloss.\nFIGURE2. ModelArchitecture:InferenceSetup.Themodulesbeingusedinthesystemaredependentonwhichtask.FortheASR,theinputspeech\ngoesthroughthesamemodulesasinthetrainingsetupwithanadditionallanguagemodeltooutputthepredictedtext.Forthespeaker"
+  },
+  "25": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 25,
+    "chunk_size": 453,
+    "text": "recognition,noadditionalmodulesareconcatenatedtoproducethespeakerembeddingandthepredictedidentity.FortheTTStask,avocoderis\nusedtosynthesizethemelspectrogramstoaspeechwaveform.\nflowduringtrainingandinference,andhoweachmoduleis spectrograminfunction,butthefeaturesarelearnedthrough\nconnected. training and expected to contain both speaker and non-\nspeaker information. This module is needed whenever a\nspeechinputisrequiredforaspecifictask,i.e.ASR,speaker"
+  },
+  "26": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 26,
+    "chunk_size": 464,
+    "text": "A. SPEECHENCODER recognition,andspeakerembeddingextraction.\nThe speech encoder serves as the initial feature extraction\nfor speech input. This is based on the Wav2Vec2.0 [4]\nfeature encoder. It consists of several 1D-convolutional B. TEXTENCODER\nblocksfollowedbyaGELUactivationfunction.Thepurpose Like the speech encoder, the text encoder serves as\nof this block is to extract a latent speech representation the initial feature extraction for text input. This is a"
+  },
+  "27": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 27,
+    "chunk_size": 240,
+    "text": "fromtherawinputwaveformandtodownsamplethesignal simple trainable embedding layer followed by conformer\nto a lower resolution. The outputs are similar to a mel encoders to extract text-specific representations. Conformer\nVOLUME12,2024 145957"
+  },
+  "28": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 28,
+    "chunk_size": 410,
+    "text": "--- Page 4 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nencoders [36] consist of two feed forward layers with The module is trained using the Connectionist Temporal\nhalf-step residual connection, sandwiching a multi-headed Classification(CTC)loss.\nself-attentionlayeranda1D-convolutionlayer,followedby\nalayernorm.Thesemodelsarecapableofcapturinglocaland G. MELSPECTROGRAMDECODER"
+  },
+  "29": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 29,
+    "chunk_size": 441,
+    "text": "globaldependencies ofasequence throughconvolutionand The mel spectrogram decoder module is also composed\nattentionheads. of Conformer blocks to decode mel spectrograms and 1D-\nconvolutional blocks that act as the postnet, similar to\nC. ALIGNMENTENCODERANDDURATIONPREDICTOR Tacotron 2 [41]. Before entering the decoder, the speaker\nThe speech and text features will have different lengths embedding output of the speaker recognition module is"
+  },
+  "30": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 30,
+    "chunk_size": 435,
+    "text": "after the initial encoders. As stated in MAESTRO [30], projected and added to the shared encoder outputs. The\nmerging these two without alignment will result in poor module is trained using MAE/L1 loss that are computed\nperformance. The purpose of these modules is to align and beforeandafterthepostnet.\nupsamplethetextfeaturestomatchthelengthofthespeech\nfeatures. The aligner module is based on Badlani et al. H. SHAREDLAYERSANDLOSSES"
+  },
+  "31": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 31,
+    "chunk_size": 441,
+    "text": "work [37]. It is an unsupervised method using forward- In summary, there are four losses that propagate in the\nsum, Viterbi, and a static prior, to learn the alignments entiresystem:speakerrecognition,modalitymatching,ASR,\nand durations between text and speech. These durations and TTS losses. Based on Figure 2, the speech and shared\nare subsequently used by the duration predictor which is encodersareusedonmorethanonetask.Thespeechencoder"
+  },
+  "32": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 32,
+    "chunk_size": 451,
+    "text": "based on FastSpeech [38]. Additionally, the text features istrainedonthelossesofthethreetasks:speakerrecognition;\narefirstconditionedonspeakerembeddingsbeforeentering ASR; and modality matching, while the shared encoder is\nthe duration predictor. The aligner module is trained using trained on all but the speaker recognition. Since no task is\nforward-sum and binarization losses, while the duration moreimportantthantheothers,nolossweighingisemployed"
+  },
+  "33": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 33,
+    "chunk_size": 474,
+    "text": "predictoristrainedusingmean-squarederrorlossinthelog foralltheexperiments.\ndomain.\nAsseeninFigure1,stop-gradientsareemployedinthese IV. EXPERIMENTSETUP\nmodules during training. The gradients computed from the Standardmetricswereusedforeachtasktoevaluateoverall\nlossesinthesetwomodulesarenotpropagatedtotherestof performance. Word and character error rates (WER/CER)\nthesystemandlossesfromothermodulesdonotaffectthese. were computed for the ASR task. A pretrained statistical"
+  },
+  "34": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 34,
+    "chunk_size": 462,
+    "text": "languagemodelwasusedthroughshallowfusiontoaugment\nD. SHAREDENCODER theASRperformance.Itisthe4-gramARPALMtrainedon\nThe shared encoder accepts both speech and text features LibriSpeechdataset.2 Forthespeakerrecognition,predicted\nas inputs. This is composed of several conformer encoder identity accuracy was used for the training speakers while\nblocks similar to the text encoder. During training, paired unseen speakers were plotted using t-distributed Stochastic"
+  },
+  "35": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 35,
+    "chunk_size": 435,
+    "text": "speech-text inputs are fed into the module and the mean Neighbor Embedding (t-SNE). For the TTS task, a vocoder\nabsolute error (MAE/L1) loss is calculated between the basedonMulti-BandMelGAN[15]andcustomizedparam-\noutputsasthemodalitymatchingloss.Thisforcesthefeatures eters was trained on the training set ground-truth mel\nto be identical regardless of the input modality, compared spectrograms to synthesize the audio waveforms.3 Mel"
+  },
+  "36": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 36,
+    "chunk_size": 446,
+    "text": "to using a distance metric which only brings the features Cepstral Distortion (MCD)4 was calculated between the\ncloserintheembeddingspace.Theoretically,theoutputofthe synthesized and ground-truth speech waveforms. Dynamic\nsharedencodercontainsspeaker-independentinformation. Time Warping (DTW) was used when computing MCD\nto accommodate temporal differences. Two Mean Opinion\nScorepredictionnetworks,NISQA[42]andSSL-MOS[43],\nE. SPEAKERRECOGNITION"
+  },
+  "37": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 37,
+    "chunk_size": 462,
+    "text": "E. SPEAKERRECOGNITION\nwere also used to relatively compare the synthesis outputs.\nThespeakerrecognitionmoduleisbasedontheMulti-scale\nThese prediction networks can scale easily compared to\nFeature Aggregation (MFA) Conformer [39]. The refer-\nsubjectiveevaluationsandwhilethesepredictionsystemsare\nence work uses 80-dimensional filter banks, while this\nnotabsolutereflectionsofsubjectiveMOS,theyareenough\nconfiguration uses learned speech representation. The final"
+  },
+  "38": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 38,
+    "chunk_size": 462,
+    "text": "toprovideinsightsfortherelativeperformanceofthemodels.\nlayer outputs before the classification layer are the speaker\nThe dataset used for the experiments was the CSTR\nembeddings which are also used by the mel spectrogram\nVCTKCorpus[44].Itcontainsatotalof109speakerswith\ndecoder. The module is trained using Additive Margin\nabout400sentenceseach,averaging20minutesperspeaker.\nSoftmax(AMSoftmax)[40]loss.\n9 speakers were randomly chosen for the \u2018\u2018unseen\u2019\u2019 test set"
+  },
+  "39": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 39,
+    "chunk_size": 361,
+    "text": "andtheremaining100speakershave5%oftheirtotalnumber\nF. TOKENDECODER\nThe token decoder module is composed of a single feed\n2http://openslr.org/11\nforward layer, which projects the shared encoder outputs 3https://github.com/kan-bayashi/ParallelWaveGAN\nto the vocabulary size, making it the classification layer. 4https://pypi.org/project/pymcd\n145958 VOLUME12,2024"
+  },
+  "40": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 40,
+    "chunk_size": 390,
+    "text": "--- Page 5 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nofutterancesrandomlychosenforthe\u2018\u2018seen\u2019\u2019testset.Intotal, modulesdescribedinthisparagraphwereimplementedusing\nthere were 43 male and 57 female speakers in the seen test theESPNettoolkit[46].\nset, and 3 male, 6 female speakers in the unseen test set. All modules were trained simultaneously with a static"
+  },
+  "41": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 41,
+    "chunk_size": 414,
+    "text": "Moreover, the voice conversion evaluation set incorporated learning rate of 1e-4. No loss weighing was applied and\n670pairedpermutationsofsameutterancesbutwithdifferent there was no early stop or layer freezing for any modules\nspeakers,fromtheseentestset. throughout the training process. The model was trained\nMin-max normalization was performed first on the raw on 2 Nvidia Titan RTX, with a batch size of 2, and"
+  },
+  "42": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 42,
+    "chunk_size": 415,
+    "text": "speechwaveformbeforeenteringthemodel.80-dimensional gradient accumulation was applied for 4 steps, making an\nmel spectrograms were extracted using a hop size of effectivebatchsizeof16peroptimizationsteps.Thewhole\n320 samples and a window length of 1280 samples. This is architecturewastrainedfor450epochs.\ndifferenttotheusualmelspectrogramextractionparameters, Additionally, two single-task equivalent models of the"
+  },
+  "43": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 43,
+    "chunk_size": 435,
+    "text": "and the reason for that is to match the output resolution joint architecture were trained for comparison: ASR-only\nof the speech encoder while also retaining the window and TTS-SpkRecog. The purpose of these models is to\nlength-hopsizeratio.Thetextinputs/targetswereconverted provideabaselineperformancebetweentrainingasingle-task\nintophonemesusingg2pE[45]forthetextencoderinput,but modelandtheproposedmultitaskarchitecture.Thesemodels"
+  },
+  "44": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 44,
+    "chunk_size": 446,
+    "text": "retainedtheuppercaselettervocabularyfortheASRtargets. followed the same specifications of the joint model but\nThespeechencoderfollowedthesetupofWav2Vec2.0[4] the modules present are only those relevant to the task\nwith seven 1D-convolution layers of kernel sizes [10, 3, 3, itself. The ASR-only was trained for 175 epochs, while\n3, 3, 2, 2] and strides [5, 2, 2, 2, 2, 2, 2]. The encoder took the TTS-SpkRecog was trained for 130 epochs. Figure 3"
+  },
+  "45": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 45,
+    "chunk_size": 494,
+    "text": "in16KHzrawwaveformanddownsampledittoa50Hz,512- showsthediagramofthedetachedmodelsandtheassociated\ndimensional latent representation resolution. This module modules for each and Table 11 in Appendix A provides a\nused the Hugging Face Transformers implementation of detailed breakdown of which modules are present for these\nWav2Vec2.5 The speaker recognition module followed the baselinemodels.\nMFA-Conformersetup[39],particularlythe1/2subsampling\nrate.Thenumberofconformerblockswasreducedto3,the"
+  },
+  "46": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 46,
+    "chunk_size": 473,
+    "text": "rate.Thenumberofconformerblockswasreducedto3,the\nV. RESULTS\nAMSoftmax margin was 0.4 and the scaling factor was 30.\nA. MEMORYFOOTPRINT\nThismoduleusedtheofficialimplementationreleasedbythe\nTable 1 shows the model sizes for each setup. By sharing\nauthors.6\ntheencoderlayer,therewasminimalincreaseinthenumber\nThealignmentencoderusedtwo1D-convolutionallayers\nof parameters and memory size for the joint architecture.\nfor the input text and 3 layers for the speech features. The"
+  },
+  "47": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 47,
+    "chunk_size": 449,
+    "text": "In summary, there is 28.17% decrease in memory footprint\nconvolutions had kernel sizes 3 for the first few layers and\nfor using the Joint model. For fairer comparisons between\n1forthelastconvolutionlayer,whileallstrideswere1.For\nthedetachedandjointperformance,thesetupswereretained\nthe duration predictor, 2 layers of 1D-convolution, ReLU\nwhere possible. The module breakdown is also available in\nactivation, LayerNorm, and Dropout were implemented."
+  },
+  "48": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 48,
+    "chunk_size": 440,
+    "text": "AppendixA.Inthesametable,detailsaboutthestate-of-the-\nThe text encoder embedding layer had a vocabulary size\nart(SotA)modelsforASRandTTSarealsoincluded.\nof 79, for the phonemes and special characters, and an\nembeddingdimensionof384.Thiswasfollowedby4blocks\nof conformer encoders with 384 attention dimensions, B. SPEAKERRECOGNITION\n2 attention heads, 1536-dimensional feed forward layers, The speaker recognition module obtained an accuracy"
+  },
+  "49": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 49,
+    "chunk_size": 434,
+    "text": "and convolutional kernel of 7. The final output of the text of 97.64% accuracy in the test set. To visualize the\nencoder had 512 dimensions. The shared encoder consisted 256-dimensionalspeakerembeddings,t-SNEtechniquewas\nof 8 conformer blocks with 512 attention dimension, applied and results are shown in Figure 4. The top plot\n8attentionheads,1024-dimensionalfeedforwardlayers,and shows10randomspeakersclearlyclusteredwhilethebottom"
+  },
+  "50": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 50,
+    "chunk_size": 439,
+    "text": "convolutional kernel of 31. The ASR module was a single plot shows the 10 unseen speakers with minimal clustering.\nfeed forward network with input dimension of 512 (output Themodulelearnedthetrainingspeakers\u2019characteristicsas\ndimension of the shared encoder) and output dimension of evidencedbythehighaccuracyandclustering,butoverfitted\n32,whichwasalsothevocabularysize.TheTTSmodulewas to them as shown in the unseen speaker plot. This can"
+  },
+  "51": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 51,
+    "chunk_size": 398,
+    "text": "anothersetof4conformerblockswiththesameparameters be remedied by increasing the number of speakers in the\nasthetextencoder,excepttheconvolutionalkernelof31and training set, hence increasing the model\u2019s generalizability\noutput dimension of 80, which was the mel spectrogram. capabilities.\nFinally, the postnet was composed offive 1D-convolutional Tofurthercontextualizetheresults,Table2showsreported"
+  },
+  "52": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 52,
+    "chunk_size": 430,
+    "text": "layers with kernel size of 5 and channel size of 256. All accuracies in literature using the VCTK dataset. It is worth\nnoting that even if the same dataset were used, the training\nand testing splits, as well as experimental conditions, were\n5https://huggingface.co/docs/transformers/en/index differentforeach.Allreportedresults,includingtheproposed\n6https://github.com/zyzisyz/mfa_conformer model,areabove95%.\nVOLUME12,2024 145959"
+  },
+  "53": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 53,
+    "chunk_size": 415,
+    "text": "--- Page 6 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nFIGURE3. Detachedmodelsetup.eachmaintaskcontainedtheessentialmodulesandwerenotconnectedwiththeothertasksduring\ntraining.\nTABLE1. ModelSizeComparison.Sizesarenotadditivefortheexperimentalsetupsincetherearelayerssharedinthejointarchitecture.Thisshowsthat\nthreetaskscanbedoneinonemodelwithminimalincreaseinparametersandmemorysize."
+  },
+  "54": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 54,
+    "chunk_size": 465,
+    "text": "TABLE2. SpeakerrecognitionaccuracyonVCTKDataset.Resultsfrom TABLE3. ASRResults.WordandCharacterErrorRatesareshownfor\nliteratureshowabove95%speakerrecognitionaccuracywhichthe bothASR-onlyandtheJointmodel.Resultswithandwithoutthe\nproposedmodelisonpar. languagemodelarealsoshown.TheJointmodelhasincreasederror\nratescomparedtotheASR-onlymodel.\nare shown in Table 3. The seen and unseen speaker test set\nC. AUTOMATICSPEECHRECOGNITION werecombinedandusedfortheevaluation."
+  },
+  "55": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 55,
+    "chunk_size": 426,
+    "text": "For the ASR module, Word and Character Error Rates Without a language model, the Joint architecture has a\n(WER/CER) were calculated using the torchmetrics python 23.49%WERanda9.10%CERcomparedtothe15.56%and\npackage.7 To assess whether the model can actually predict 5.60% WER and CER of the ASR-only model. Adding the\ntherighttokens,metricswerecomputedwithandwithoutthe language model relatively improves the performance of the"
+  },
+  "56": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 56,
+    "chunk_size": 268,
+    "text": "helpoftheARPALM.Asummaryofthecalculatedmetrics Joint model by 22.61% and 12.64% in WER and CER, but\nstillhashighererrorratescomparedtotheASR-onlymodel.\n7https://pypi.org/project/torchmetrics/ While both the Joint and ASR-only models are capable of\n145960 VOLUME12,2024"
+  },
+  "57": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 57,
+    "chunk_size": 475,
+    "text": "--- Page 7 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nTABLE4. ASRSampleOutputs.Languagemodelwasusedtoproducethetranscribedoutputs.Theincorrectlytranscribedwordsareitalicizedinboth\ncolumnsanderrorrateswerecomputedforeachsampleutterance.\nTABLE5. State-of-the-Art(SotA)ModelsASRResults.Wordandcharacter\nerrorratesonthetestsetusingSotApretrainedmodels.Expectedly,\nresultsarebetterthantheproposedmodelduetoarchitecture\ncomplexityandtrainingsetup."
+  },
+  "58": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 58,
+    "chunk_size": 482,
+    "text": "complexityandtrainingsetup.\nTABLE6. TTSResults.TTS-SpkRecogscoresarebetterthanJointmodel\nscoresbutonlybyasmallmargin.MCDscoresarebetteronbothmodels\nintheseenset,butNISQAandSSL-MOSarebetterontheunseenset.\nFIGURE4. T-distributedStochasticNeighborEmbedding(t-SNE)plotsfor\nSpeakerEmbeddings.Top:10randomspeakerfromtheseenset.Bottom:\n9speakersfromtheunseenset.Seenspeakersareclearlyclustered the table with the Joint and ASR-only results. Results are\ntogethercomparedtotheunseenspeakers."
+  },
+  "59": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 59,
+    "chunk_size": 489,
+    "text": "togethercomparedtotheunseenspeakers.\nbetterintheSotAmodels,whichisexpectedbecauseofthe\nlarge datasets, architecture, and training complexity of such\ntranscribingmeaningfulwords,theabove10%WERsuggests\nmodels.Itisduetothesereasonsthatadirectcomparisonof\nthatfurtherimprovementsshouldbemade.Sampleoutputsof\ntheproposedmodelandSotAmodelswouldbebiased.The\ntheASRtaskcanbeseeninTable4.\ntable is only given as a reference for the evaluation results.\nTable 5 shows four pretrained SotA ASR models:"
+  },
+  "60": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 60,
+    "chunk_size": 406,
+    "text": "Table 5 shows four pretrained SotA ASR models:\nBesides, the main goal of the proposed model is to be able\nWav2Vec28; Data2Vec9; Whisper10; and VoxtLM.11 These\ntoperformmultipletasksandnottoestablishstate-of-the-art\nmodels were evaluated on the test set and are shown on\nresults.\n8https://huggingface.co/facebook/wav2vec2-base-960h\nD. TEXT-TO-SPEECH\n9https://huggingface.co/facebook/data2vec-audio-base-960h"
+  },
+  "61": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 61,
+    "chunk_size": 229,
+    "text": "10https://huggingface.co/openai/whisper-base Figure 5 shows three sample pairs of synthesis and target\n11https://huggingface.co/soumi-maiti/voxtlm-k1000 mel spectrograms. In terms of MCD, the lower the value,\nVOLUME12,2024 145961"
+  },
+  "62": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 62,
+    "chunk_size": 403,
+    "text": "--- Page 8 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nFIGURE5. TTSMelSpectrograms.Firstrow:synthesizedsamples,Secondrow:targetoutputs,eachcolumnaredifferentpairs.Eachsynthesized\nsampleresemblestheirtargetcounterpartsandthereareminimaldurationdifferences.\nTABLE7. State-of-the-Art(SotA)ModelsTTSResults.Tacotron2and TABLE8. VCResults.MCDscoreishigher,NISQAarethesame,and"
+  },
+  "63": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 63,
+    "chunk_size": 449,
+    "text": "FastSpeech2modelswereevaluatedonthesamecombinedseenand SSL-MOSarelower,whencomparedtotheTTStask.\nunseentestset.ScoresforMCD,NISQA,andSSL-MOSwerecomputedfor\nallmodels.\na Parallel WaveGAN [13] vocoder.14 These models were\nalso trained in the VCTK dataset (but with different train-\ntest splits) and were evaluated on the same test set used\nin the proposed architecture. For all scores, the proposed\narchitectureshowsbetterperformancethantheSotAmodels."
+  },
+  "64": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 64,
+    "chunk_size": 481,
+    "text": "the better, with 0 being a perfect match between two\nwaveforms. NISQA and SSL-MOS are trained on datasets\nbased on the five-point absolute category for naturalness, E. VOICECONVERSION\nwith5beingExcellentand1forBad.Toreiterate,theMOS Referring to Figure 2, if the input is audio/speech, it will\npredictionnetworkswereonlyusedforevaluatingtherelative go through the speech encoder and shared encoder to\nperformanceofthemodels. output the encoded acoustic embeddings. However, instead"
+  },
+  "65": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 65,
+    "chunk_size": 450,
+    "text": "In the seen set, there is only 0.08 difference between of using it for the token decoder, by inputting it to the mel\nthe average MCD of the TTS-SpkRecog and Joint models, spectrogramdecoder,togetherwithanotherspeechinputfor\n0.02 difference for the NISQA, and 0.15 difference for the thetargetspeakerembeddings,theresultingprocessisvoice\nSSL-MOS. In the unseen set, the differences are slightly conversion. This is only possible since the model forces"
+  },
+  "66": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 66,
+    "chunk_size": 421,
+    "text": "higherwith0.11,0.12,and0.17forMCD,NISQA,andSSL- speech and text inputs to have the same encoded features\nMOS, respectively. Based on the samples in Figure 5, the throughthemodalitymatchinglossduringtraining.\nJointmodelcandecodemelspectrogramswhichsynthesizes Table8summarizestheresultsfortheVCtask.Whilethe\nto fairly natural speech and the intended identity. While all mean MCD is higher and the SSL-MOS is lower than the"
+  },
+  "67": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 67,
+    "chunk_size": 429,
+    "text": "metrics are better for the TTS-SpkRecog model, numbers TTS results, the NISQA is the same. Figure 6 shows two\nshowthatthereisminimalperformancedropintheTTStask conversionsamples,onemale-to-femaleandonefemale-to-\noftheJointmodel.Thescoresfortheunseensetarealsogood male.Visually,thesynthesizedmelspectrogramsarecloseto\nindications that the TTS module can still synthesize speech thatofthesourcemelspectrograms,butthemodeliscapable"
+  },
+  "68": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 68,
+    "chunk_size": 495,
+    "text": "evenonunseenspeakers. of making fine changes to transform the identity of the\nTable7showstwopretrainedSotATTSmodels:Tacotron speaker, using a random sample of the target. Additionally,\n212 and FastSpeech 213 which were used together with thedurationofspeechisnotchangedbetweenthesourceand\nsynthesizedoutput.\n12https://huggingface.co/espnet/kan-bayashi_vctk_xvector_tacotron2\n13https://huggingface.co/espnet/kan-bayashi_vctk_xvector_conformer_ 14https://drive.google.com/open?id=1qoocM-VQZpjbv5B-"
+  },
+  "69": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 69,
+    "chunk_size": 49,
+    "text": "fastspeech2 zVJpdraazGcPL0So\n145962 VOLUME12,2024"
+  },
+  "70": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 70,
+    "chunk_size": 441,
+    "text": "--- Page 9 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nFIGURE6. VCMelSpectrograms.Firstcolumn:sourcesamples,Secondcolumn:referencespeakers,Thirdcolumn:synthesizedoutputs,eachrow\nisadifferentsource-reference-synthesistriplets.Firstrowismale-to-femalewhilesecondrowisfemale-to-maleconversion.\nTABLE10. SummaryofResults.Foreasiercomparison,ASRandTTS\nresultsoftheJointanddetachedmodelsareshowninthetable.TheJoint"
+  },
+  "71": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 71,
+    "chunk_size": 461,
+    "text": "modelhassignificantlyreducedthememoryfootprintofdoingallthree\ntaskscomparedtousingindividualmodelsforeachtask.\nFIGURE7. ConflictingGradients.Blue:SharedEncoder,Red:Speech\nEncoder.Theplotshowsthepercentageamountofconflictinggradients\nineachmoduleforthefirst200stepsofepoch451.\nTABLE9. ConflictingGradients.Thepercentageamountofgradientswith\ndifferentdirectionsforeachstepinepoch451.Almost50%ofalllayers\nhaveconflictingdirectionswhichinterfereswiththeASRtraining."
+  },
+  "72": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 72,
+    "chunk_size": 473,
+    "text": "Figure 7 shows the percentage of layers with conflicting\ngradients in each module for the first 200 steps of epoch\n451. The shared encoder has 298 sets of parameters and\nthe speech encoder has 13 sets. The ASR loss and the TTS\nloss gradients were computed in the shared encoder while\nthe ASR loss and Speaker Recognition loss gradients were\ncomputedinthespeechencoder.Table9showsthesummary\nof the computed statistics. Overall, there are about 50% of\nF. CONFLICTINGGRADIENTS"
+  },
+  "73": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 73,
+    "chunk_size": 424,
+    "text": "F. CONFLICTINGGRADIENTS\nMultitask learning has an innate problem of interference conflictinggradientsineverytrainingstep,whichinterfered\nbetween different tasks which sometimes lead to reduced withtheASRtask,causingalowerperformancecomparedto\noverall performance. When comparing the Joint model theASR-onlymodel.\nto the detached models, the most significant performance For easier comparison, Table 10 summarizes the perfor-"
+  },
+  "74": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 74,
+    "chunk_size": 439,
+    "text": "drop can be found in the ASR task. Looking back at mance evaluation between the proposed Joint architecture\nthe model architecture in Figure 2, the ASR branch has andthedetachedmodels.\nthe two shared modules, speech and shared encoder, and\ntherefore experiences the most interference. To quantify VI. CONCLUSIONANDFUTUREWORK\nthis interference, the amount of conflicting gradients were Inthispaper,amodelarchitecturethatusesjointspeech-text"
+  },
+  "75": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 75,
+    "chunk_size": 441,
+    "text": "computed in both shared modules. Conflicting gradients, embeddings for three speech processing task is presented.\nasdefinedin[51],aregradientsofeachtaskwherethecosine Themainadvantageofusingthisarchitectureistoreducethe\nsimilarityislessthan0.Thisdoesnotincludethemagnitude memory-footprintrequiredtorunASR,SpeakerRecognition,\ndifferenceofeachgradient,onlythedirection. andTTStasks.Thisparticularsetupshowsa28.17%decrease\nVOLUME12,2024 145963"
+  },
+  "76": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 76,
+    "chunk_size": 465,
+    "text": "--- Page 10 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nTABLE11. FullModelBreakdown.Thistableshowsthememorysize,\nnumberofparametersforeachmodule,andalsowhichmodulesare\nfoundinthedetachedmodels.TheJointmodelcontainsallmodules.\nFIGURE9. ASRLossandAccuracy.Blue:ASR-only,Red:Joint.Lossesfor\nbothmodelsarealmostequalbytheendoftrainingbuttheerrorrates\narenotclosetoeachother.\nFIGURE8. SpeakerRecognitionLossandAccuracy.Blue:TTS-SpkRecog,"
+  },
+  "77": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 77,
+    "chunk_size": 488,
+    "text": "Red:Joint.PlotsshowthatwhileJointmodellossesdoesnotcomeclose\ntoTTS-SpkRecog,theaccuracydifferenceisstillminimal.\nincorporate this process and was also evaluated with scores\nin the memory footprint compared to using two single-task of5.22,2.98,and2.73inMCD,NISQA,andSSL-MOS.\nmodels.Asharedencoderwasutilizedtounifythespeechand Multitaskmodelsaregoodatreducingtheoverallmemory\ntextembeddings,andthedecodersaretrainedsimultaneously. footprint, but suffer from interference between each task."
+  },
+  "78": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 78,
+    "chunk_size": 449,
+    "text": "The proposed model was evaluated and compared to its Therefore,incorporatinggradientmanipulationforlowering\ndetached/single-task counterparts. The speaker recognition the effect of interference is a potential future direction of\ntask had 97.64% accuracy on the seen speakers. A WER of thisresearch.Otherdirectionsaretheuseofalargerdataset,\n18.18% and CER of 7.95% were evaluated from the ASR and the exploration of the model transferability to other"
+  },
+  "79": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 79,
+    "chunk_size": 438,
+    "text": "module. For the TTS task, the results were closer to the domains such as child-speech and low-resource languages.\nsingle-task model with an MCD of 4.31, NISQA score of Additionally,evaluatingthespeech-textembeddingsonother\n2.98, and SSL-MOS score of 3.28 on the seen speaker set, downstream tasks such as semantic matching, speech trans-\nand4.79,2.98,and3.40ontheunseenset.WhileVCisnot lation,andspokenlanguageunderstanding,withandwithout"
+  },
+  "80": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 80,
+    "chunk_size": 131,
+    "text": "includedin thetrainingtasks,the proposedarchitecturecan finetuning,willbeexplored.Finally,experimentsonporting\n145964 VOLUME12,2024"
+  },
+  "81": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 81,
+    "chunk_size": 479,
+    "text": "--- Page 11 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\nB. AUTOMATICSPEECHRECOGNITION\nTraining losses and seen test set WER and CER plots for\nASR-onlyandJointmodelarefoundinFigure9.Bytheend\noftraining,theJointmodelhasalmostthesamelossesasthe\nASR-onlymodel.However,thisdoesnottranslatetosimilar\nperformance as seen in the WER and CER plots. There is\nabout 7.78% and 3.50% difference in WER and CER by\nepoch175ofASR-onlyandepoch450ofJoint.Thereason"
+  },
+  "82": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 82,
+    "chunk_size": 473,
+    "text": "epoch175ofASR-onlyandepoch450ofJoint.Thereason\nfor this performance difference is discussed in Section V\nunderConflictingGradients.\nC. TEXT-TO-SPEECH\nPlots for the training losses and MCD for the TTS task,\nevaluated in the seen test set, are found in Figure 10. Both\nmodelshavealmoststableMCDbyepoch100andminimal\nchanges afterwards. By the end of training there is only\n0.08MCDdifferencebetweenepoch130ofTTS-SpkRecog\nand epoch 450 of Joint. Overall, there is no performance"
+  },
+  "83": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 83,
+    "chunk_size": 404,
+    "text": "difference,similartothespeakerrecognitiontask.\nREFERENCES\n[1] L. Wang, N. Huang, Y. Hong, L. Liu, X. Guo, and G. Chen, \u2018\u2018Voice-\nbased Ai in call center customer service: A natural field experiment,\u2019\u2019\nProd. Operations Manage., vol. 32, no. 4, pp.1002\u20131018, 2023.\n[Online]. Available: https://onlinelibrary.wiley.com/doi/abs/10.1111/\nFIGURE10. TTSLossandMCD.Blue:TTS-SpkRecog,Red:Joint.Thelosses poms.13953"
+  },
+  "84": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 84,
+    "chunk_size": 456,
+    "text": "arealmostequalbytheendoftrainingandtheMCDvaluesarecloseto [2] Z.Zhang,B.Li,andL.Liu,\u2018\u2018TheimpactofAI-basedconversationalagent\neachother.\non the firms\u2019 operational performance: Empirical evidence from a call\ncenter,\u2019\u2019Appl.Artif.Intell.,vol.37,no.1,Dec.2023,Art.no.2157592,\nthe architecture to low-resource and memory-constrained doi:10.1080/08839514.2022.2157592.\ndeviceswillbeinvestigated. [3] S. Schneider, A. Baevski, R. Collobert, and M. Auli, \u2018\u2018Wav2vec:"
+  },
+  "85": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 85,
+    "chunk_size": 403,
+    "text": "Unsupervisedpre-trainingforspeechrecognition,\u2019\u2019inProc.Interspeech,\nSep.2019,pp.3465\u20133469.\nAPPENDIXA [4] A. Baevski, Y. Zhou, A. Mohamed, and M. Auli, \u2018\u2018Wav2vec 2.0:\nAframeworkforself-supervisedlearningofspeechrepresentations,\u2019\u2019in\nFULLMODELBREAKDOWN\nAdvancesinNeuralInformationProcessingSystems,vol.33.RedHook,\nTable11showsthememorysize,numberofparameters,and NY,USA:CurranAssociates,2020,pp.12449\u201312460."
+  },
+  "86": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 86,
+    "chunk_size": 395,
+    "text": "confirmationifthemoduleispresentinthedetachedmodels. [5] W.-N. Hsu, B. Bolte, Y. H. Tsai, K. Lakhotia, R. Salakhutdinov, and\nFortheASR-onlymodel,thetextencoder,aligner,duration, A.Mohamed,\u2018\u2018HuBERT:Self-supervisedspeechrepresentationlearning\nbymaskedpredictionofhiddenunits,\u2019\u2019IEEE/ACMTrans.Audio,Speech,\nspeakerrecognition,andTTSmodulesarenotpresent.Onthe\nLang.,Process.,vol.29,pp.3451\u20133460,2021."
+  },
+  "87": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 87,
+    "chunk_size": 475,
+    "text": "Lang.,Process.,vol.29,pp.3451\u20133460,2021.\nother hand, only the ASR module is not included in the [6] S. Chen, C. Wang, Z. Chen, Y. Wu, S. Liu, Z. Chen, J. Li,\nTTS-SpkRecogmodel. N. Kanda, T. Yoshioka, X. Xiao, J. Wu, L. Zhou, S. Ren, Y. Qian,\nY. Qian, J. Wu, M. Zeng, X. Yu, and F. Wei, \u2018\u2018WavLM: Large-\nscale self-supervised pre-training for full stack speech processing,\u2019\u2019\nAPPENDIXB IEEE J. Sel. Topics Signal Process., vol. 16, no. 6, pp.1505\u20131518,\nOct.2022.\nTRAININGRESULTS"
+  },
+  "88": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 88,
+    "chunk_size": 435,
+    "text": "Oct.2022.\nTRAININGRESULTS\n[7] A.Radford,J.W.Kim,T.Xu,G.Brockman,C.Mcleavey,andI.Sutskever,\nThis section gives more details about the training results of\n\u2018\u2018Robustspeechrecognitionvialarge-scaleweaksupervision,\u2019\u2019inProc.\nthedetachedandjointmodels.Lossesandevaluationmetrics 40thInt.Conf.Mach.Learn.,A.Krause,E.Brunskill,K.Cho,B.Engel-\nper10checkpointsareshownforeachtask. hardt,S.Sabato,andJ.Scarlett,Eds.,vol.202,Jul.2023,pp.28492\u201328518."
+  },
+  "89": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 89,
+    "chunk_size": 493,
+    "text": "[Online].Available:https://proceedings.mlr.press/v202/radford23a.html\n[8] N.Li,S.Liu,Y.Liu,S.Zhao,andM.Liu,\u2018\u2018Neuralspeechsynthesiswith\nA. SPEAKERRECOGNITION transformernetwork,\u2019\u2019inProc.AAAIConf.Artif.Intell.,Jul.2019,vol.33,\nno.1,pp.6706\u20136713.\nFigure8showsthetraininglossesandseentestsetaccuracy\n[9] Y. Ren, C. Hu, X. Tan, T. Qin, S. Zhao, Z. Zhao, and T.-Y. Liu,\nof the speaker recognition task. Looking at the losses, the\n\u2018\u2018FastSpeech 2: Fast and high-quality end-to-end text to speech,\u2019\u2019 in"
+  },
+  "90": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 90,
+    "chunk_size": 478,
+    "text": "Jointmodelconvergedataroundepoch110andminimalloss Proc.Int.Conf.Learn.Represent.,2021,pp.1\u201315.[Online].Available:\nchangesfollowedafterwards.However,bothmodelsalready https://openreview.net/forum?id=piLPYqxtWuA\n[10] A.Lancucki,\u2018\u2018Fastpitch:Paralleltext-to-speechwithpitchprediction,\u2019\u2019\nhaveabove95%accuracyevenbeforeepoch100.Bytheend\nin Proc. IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP),\nof training, the Joint model has 97.64% accuracy at epoch Jun.2021,pp.6588\u20136592."
+  },
+  "91": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 91,
+    "chunk_size": 354,
+    "text": "450 and the TTS-SpkRecog model has 98.39% accuracy at [11] C.Miao,S.Liang,M.Chen,J.Ma,S.Wang,andJ.Xiao,\u2018\u2018Flow-TTS:\nAnon-autoregressivenetworkfortexttospeechbasedonflow,\u2019\u2019inProc.\nepoch130.Overall,thereisnodifferenceintheperformance\nIEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), May 2020,\nbetweenthetwomodels. pp.7209\u20137213.\nVOLUME12,2024 145965"
+  },
+  "92": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 92,
+    "chunk_size": 484,
+    "text": "--- Page 12 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\n[12] J.Kim,S.Kim,J.Kong,andS.Yoon,\u2018\u2018Glow-TTS:Agenerativeflowfor [31] T.Saeki,H.Zen,Z.Chen,N.Morioka,G.Wang,Y.Zhang,A.Bapna,\ntext-to-speechviamonotonicalignmentsearch,\u2019\u2019inAdvancesinNeural A. Rosenberg, and B. Ramabhadran, \u2018\u2018Virtuoso: Massive multilingual\nInformation Processing Systems, vol. 33, H. Larochelle, M. Ranzato, speech-text joint semi-supervised learning for text-to-speech,\u2019\u2019 in Proc."
+  },
+  "93": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 93,
+    "chunk_size": 424,
+    "text": "R.Hadsell,M.Balcan,andH.Lin,Eds.,RedHook,NY,USA:Curran IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), Jun. 2023,\nAssociates,2020,pp.8067\u20138077. pp.1\u20135.\n[13] R. Yamamoto, E. Song, and J.-M. Kim, \u2018\u2018Parallel wavegan: A fast [32] M.G.Gonzales,P.Corcoran,N.Harte,andM.Schukat,\u2018\u2018Jointspeech-\nwaveformgenerationmodelbasedongenerativeadversarialnetworkswith textembeddingswithdisentangledspeakerfeatures,\u2019\u2019inProc.34thIrish"
+  },
+  "94": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 94,
+    "chunk_size": 474,
+    "text": "multi-resolutionspectrogram,\u2019\u2019inProc.IEEEInt.Conf.Acoust.,Speech SignalsSyst.Conf.(ISSC),Jun.2023,pp.1\u20135.\nSignalProcess.(ICASSP),May2020,pp.6199\u20136203. [33] P.B.DenesandE.N.Pinson,TheSpeechChain.Worth,1993.\n[14] J.Kong,J.Kim,andJ.Bae,\u2018\u2018HiFi-GAN:Generativeadversarialnetworks [34] T.Hori,R.Astudillo,T.Hayashi,Y.Zhang,S.Watanabe,andJ.LeRoux,\nforefficientandhighfidelityspeechsynthesis,\u2019\u2019inProc.Adv.NeuralInf. \u2018\u2018Cycle-consistencytrainingforend-to-endspeechrecognition,\u2019\u2019inProc."
+  },
+  "95": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 95,
+    "chunk_size": 442,
+    "text": "Process.Syst.,vol.33,H.Larochelle,M.Ranzato,R.Hadsell,M.Balcan, IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), 2019,\nandH.Lin,Eds.,2020,pp.17022\u201317033. pp.6271\u20136275.\n[15] G.Yang,S.Yang,K.Liu,P.Fang,W.Chen,andL.Xie,\u2018\u2018Multi-band [35] S. Maiti, Y. Peng, S. Choi, J.-W. Jung, X. Chang, and S. Watanabe,\nmelgan: Faster waveform generation for high-quality text-to-speech,\u2019\u2019 \u2018\u2018VoxtLM:Unifieddecoder-onlymodelsforconsolidatingspeechrecog-"
+  },
+  "96": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 96,
+    "chunk_size": 420,
+    "text": "in Proc. IEEE Spoken Lang. Technol. Workshop (SLT), Jan. 2021, nition, synthesis and speech, text continuation tasks,\u2019\u2019 in Proc. IEEE\npp.492\u2013498. Int.Conf.Acoust.,SpeechSignalProcess.(ICASSP),vol.1,Apr.2024,\n[16] K.Song,J.Cong,X.Wang,Y.Zhang,L.Xie,N.Jiang,andH.Wu,\u2018\u2018Robust pp.13326\u201313330.\nmelgan:Arobustuniversalneuralvocoderforhigh-fidelitytts,\u2019\u2019inProc. [36] A.Gulati,J.Qin,C.-C.Chiu,N.Parmar,Y.Zhang,J.Yu,W.Han,S.Wang,"
+  },
+  "97": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 97,
+    "chunk_size": 454,
+    "text": "13thInt.Symp.Chin.SpokenLang.Process.(ISCSLP),2022,pp.71\u201375. Z. Zhang, Y. Wu, and R. Pang, \u2018\u2018Conformer: Convolution-augmented\n[17] A. Tjandra, S. Sakti, and S. Nakamura, \u2018\u2018Machine speech chain,\u2019\u2019 transformerforspeechrecognition,\u2019\u20192020,arXiv:2005.08100.\nIEEE/ACM Trans. Audio, Speech, Lang., Process., vol. 28, [37] R.Badlani,A.Lancucki,K.J.Shih,R.Valle,W.Ping,andB.Catanzaro,\npp.976\u2013989,2020. \u2018\u2018OneTTSalignmenttorulethemall,\u2019\u2019inProc.IEEEInt.Conf.Acoust.,"
+  },
+  "98": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 98,
+    "chunk_size": 475,
+    "text": "[18] S.Karita,S.Watanabe,T.Iwata,M.Delcroix,A.Ogawa,andT.Nakatani, SpeechSignalProcess.(ICASSP),2022,pp.6092\u20136096.\n\u2018\u2018Semi-supervisedend-to-endspeechrecognitionusingtext-to-speechand [38] Y.Ren,Y.Ruan,X.Tan,T.Qin,S.Zhao,Z.Zhao,andT.-Y.Liu,\u2018\u2018Fast-\nautoencoders,\u2019\u2019inProc.IEEEInt.Conf.Acoust.,SpeechSignalProcess. speech:Fast,robustandcontrollabletexttospeech,\u2019\u2019inAdvancesinNeural\n(ICASSP),May2019,pp.6166\u20136170. Information Processing Systems, vol. 32, H. Wallach, H. Larochelle,"
+  },
+  "99": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 99,
+    "chunk_size": 442,
+    "text": "[19] Y. Ren, X. Tan, T. Qin, S. Zhao, Z. Zhao, and T.-Y. Liu, \u2018\u2018Almost A.Beygelzimer,F.d\u2019Alch\u00e9-Buc,E.Fox,andR.Garnett,Eds.,RedHook,\nunsupervisedtexttospeechandautomaticspeechrecognition,\u2019\u2019inProc. NY,USA:CurranAssociates,2019.\n36thInt.Conf.Mach.Learn.,vol.97,K.ChaudhuriandR.Salakhutdinov, [39] Y. Zhang, Z. Lv, H. Wu, S. Zhang, P. Hu, Z. Wu, H.-Y. Lee, and\nEds.,2019,pp.5410\u20135419. H.Meng,\u2018\u2018MFA-conformer:Multi-scalefeatureaggregationconformer"
+  },
+  "100": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 100,
+    "chunk_size": 431,
+    "text": "[20] N. Makishima, S. Suzuki, A. Ando, and R. Masumura, \u2018\u2018Speaker for automatic speaker verification,\u2019\u2019 in Proc. Interspeech, Sep. 2022,\nconsistency loss and step-wise optimization for semi-supervised joint pp.306\u2013310.\ntrainingofTTSandASRusingunpairedtextdata,\u2019\u2019inProc.Interspeech, [40] F.Wang,J.Cheng,W.Liu,andH.Liu,\u2018\u2018Additivemarginsoftmaxfor\nSep.2022,pp.526\u2013530. faceverification,\u2019\u2019IEEESignalProcess.Lett.,vol.25,no.7,pp.926\u2013930,"
+  },
+  "101": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 101,
+    "chunk_size": 434,
+    "text": "[21] M.HuzaifahandI.Kukanov,\u2018\u2018Ananalysisofsemantically-alignedspeech- Jul.2018.\ntextembeddings,\u2019\u2019inProc.IEEESpokenLang.Technol.Workshop(SLT), [41] J. Shen, R. Pang, R. Weiss, M. Schuster, N. Jaitly, Z. Yang, Z. Chen,\nJan.2023,pp.747\u2013754. Y. Zhang, Y. Wang, R. Skerrv-Ryan, R. Saurous, Y. Agiomvrgian-\n[22] Y.-A. Chung, W.-H. Weng, S. Tong, and J. Glass, \u2018\u2018Unsupervised nakis, and Y. Wu, \u2018\u2018Natural TTS synthesis by conditioning wavenet"
+  },
+  "102": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 102,
+    "chunk_size": 410,
+    "text": "cross-modal alignment of speech and text embedding spaces,\u2019\u2019 in on MEL spectrogram predictions,\u2019\u2019 in Proc. ICASSP, Apr. 2018,\nProc. Adv. Neural Inf. Process. Syst., vol. 31, S. Bengio, H. Wallach, pp.4779\u20134783.\nH. Larochelle, K. Grauman, N. Cesa-Bianchi, and R. Garnett, Eds., [42] G.MittagandS.M\u00f6ller,\u2018\u2018Deeplearningbasedassessmentofsynthetic\n2018. speechnaturalness,\u2019\u2019inProc.Interspeech,Oct.2020,pp.1748\u20131752."
+  },
+  "103": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 103,
+    "chunk_size": 373,
+    "text": "[23] P.DenisovandN.T.Vu,\u2018\u2018Pretrainedsemanticspeechembeddingsforend- [43] E. Cooper, W.-C. Huang, T. Toda, and J. Yamagishi, \u2018\u2018Generalization\nto-end spoken language understanding via cross-modal teacher\u2013student abilityofMOSpredictionnetworks,\u2019\u2019inProc.IEEEInt.Conf.Acoust.,\nlearning,\u2019\u2019inProc.Interspeech,Oct.2020,pp.881\u2013885. SpeechSignalProcess.(ICASSP),May2022,pp.8442\u20138446."
+  },
+  "104": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 104,
+    "chunk_size": 456,
+    "text": "[24] P.-A.Duquenne,H.Gong,andH.Schwenk,\u2018\u2018Multimodalandmultilingual [44] J. Yamagishi, C. Veaux, and K. MacDonald, \u2018\u2018CSTR VCTK Corpus:\nembeddings for large-scale speech mining,\u2019\u2019 in Proc. Adv. Neural Inf. English multi-speaker corpus for CSTR voice cloning toolkit (version\nProcess.Syst.,vol.34,M.Ranzato,A.Beygelzimer,Y.Dauphin,P.Liang, 0.92),\u2019\u2019 Centre Speech Technol. Res. (CSTR), Univ. Edinburgh, Tech.\nandJ.W.Vaughan,Eds.,2021,pp.15748\u201315761. Rep.,2019."
+  },
+  "105": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 105,
+    "chunk_size": 368,
+    "text": "[25] R.Ye,M.Wang,andL.Li,\u2018\u2018End-to-endspeechtranslationviacross-modal [45] K. Park and J. Kim. (2019). G2pe. [Online]. Available:\nprogressivetraining,\u2019\u2019inProc.Interspeech,Aug.2021,pp.2267\u20132271. https://github.com/Kyubyong/g2p\n[26] R. Zheng, J. Chen, M. Ma, and L. Huang, \u2018\u2018Fused acoustic and text [46] S. Watanabe, T. Hori, S. Karita, T. Hayashi, J. Nishitoba, Y. Unno,"
+  },
+  "106": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 106,
+    "chunk_size": 425,
+    "text": "encoding for multimodal bilingual pretraining and speech translation,\u2019\u2019 N.E.Y.Soplin, J. Heymann, M. Wiesner, N. Chen, A. Renduchintala,\n2021,arXiv:2102.05766. andT.Ochiai,\u2018\u2018ESPnet:End-to-endspeechprocessingtoolkit,\u2019\u2019inProc.\n[27] A.Bapna,Y.AnChung,N.Wu,A.Gulati,Y.Jia,J.H.Clark,M.Johnson, Interspeech,Sep.2018,pp.2207\u20132211,doi:10.21437/Interspeech.2018-\nJ. Riesa, A. Conneau, and Y. Zhang, \u2018\u2018SLAM: A unified encoder for 1456."
+  },
+  "107": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 107,
+    "chunk_size": 462,
+    "text": "speechandlanguagemodelingviaspeech-textjointpre-training,\u2019\u20192021, [47] A.Baevski,W.-N.Hsu,Q.Xu,A.Babu,J.Gu,andM.Auli,\u2018\u2018Data2vec:\narXiv:2110.10329. Ageneralframeworkforself-supervisedlearninginspeech,visionand\n[28] J.Devlin,M.-W.Chang,K.Lee,andK.Toutanova,\u2018\u2018BERT:Pre-training language,\u2019\u2019inProc.39thInt.Conf.Mach.Learn.,vol.162,K.Chaudhuri,\nofdeepbidirectionaltransformersforlanguageunderstanding,\u2019\u2019inProc. S.Jegelka,L.Song,C.Szepesvari,G.Niu,andS.Sabato,Eds.,2022,"
+  },
+  "108": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 108,
+    "chunk_size": 441,
+    "text": "Conf. North Amer. Chapter Assoc. Comput. Linguistics, Hum. Lang. pp.1298\u20131312.\nTechnol.,vol.1.Minneapolis,MI,USA:AssociationforComputational [48] J.Medikonda,S.Bhardwaj,andH.Madasu,\u2018\u2018Aninformationset-based\nLinguistics,Jun.2019,pp.4171\u20134186. robust text-independent speaker authentication,\u2019\u2019 Soft Comput., vol. 24,\n[29] Y.-A. Chung, Y. Zhang, W. Han, C.-C. Chiu, J. Qin, R. Pang, and no.7,pp.5271\u20135287,Apr.2020,doi:10.1007/s00500-019-04277-9."
+  },
+  "109": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 109,
+    "chunk_size": 415,
+    "text": "Y. Wu, \u2018\u2018W2v-BERT: Combining contrastive learning and masked [49] J. Wang, K.-C. Wang, M. T. Law, F. Rudzicz, and M. Brudno,\nlanguagemodelingforself-supervisedspeechpre-training,\u2019\u2019inProc.IEEE \u2018\u2018Centroid-baseddeepmetriclearningforspeakerrecognition,\u2019\u2019inProc.\nAutom. Speech Recognit. Understand. Workshop (ASRU), Dec. 2021, IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), May 2019,\npp.244\u2013250. pp.3652\u20133656."
+  },
+  "110": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 110,
+    "chunk_size": 489,
+    "text": "pp.244\u2013250. pp.3652\u20133656.\n[30] Z. Chen, Y. Zhang, A. Rosenberg, B. Ramabhadran, P. J. Moreno, [50] N.Chauhan,T.Isshiki,andD.Li,\u2018\u2018Text-independentspeakerrecognition\nA. Bapna, and H. Zen, \u2018\u2018MAESTRO: Matched speech text represen- systemusingfeature-levelfusionforaudiodatabasesofvarioussizes,\u2019\u2019\ntations through modality matching,\u2019\u2019 in Proc. Interspeech, Sep. 2022, Social Netw. Comput. Sci., vol. 4, no. 5, p.531, Jul. 2023, doi:\npp.4093\u20134097. 10.1007/s42979-023-02056-w.\n145966 VOLUME12,2024"
+  },
+  "111": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 111,
+    "chunk_size": 418,
+    "text": "--- Page 13 ---\nM.G.Gonzalesetal.:JointSpeech-TextEmbeddingsforMultitaskSpeechProcessing\n[51] T.Yu,S.Kumar,A.Gupta,S.Levine,K.Hausman,andC.Finn,\u2018\u2018Gradient NAOMI HARTE received the B.A.I. degree\nsurgery for multi-task learning,\u2019\u2019 in Advances in Neural Information in electronic engineering from Trinity College\nProcessing Systems, vol. 33, H. Larochelle, M. Ranzato, R. Hadsell, Dublin, in 1995, and the Ph.D. degree in"
+  },
+  "112": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 112,
+    "chunk_size": 497,
+    "text": "M.Balcan,andH.Lin,Eds.,RedHook,NY,USA:CurranAssociates, engineering from Queen\u2019s University Belfast,\n2020,pp.5824\u20135836. in1999.\nFrom 1999 to 2008, she worked with various\nstart-upsinthefieldofDSPsystemsdevelopment,\nincluding her own company. She is currently a\nProfessor of speech technology with the School\nMICHAEL GIAN GONZALES (Member, IEEE) of Engineering, Trinity College Dublin. She is\nreceivedtheB.S.degreeinelectronicsandcom- also a Co-PI and the Founding Member with the ADAPT SFI Centre,"
+  },
+  "113": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 113,
+    "chunk_size": 466,
+    "text": "munications engineering from the University of wheresheleadsresearchonmultimodalinteraction.Herresearchinterests\nthePhilippinesDiliman,QuezonCity,Philippines, include audio-visual speech recognition, speech synthesis evaluation, and\nin2019.HeiscurrentlypursuingthePh.D.degree multimodalspeechanalysis.\nincomputersciencewiththeUniversityofGalway, Prof. Harte received the Google Faculty Award, in 2018, and was\nGalway,Ireland. shortlistedfortheAIIrelandAwards,in2019."
+  },
+  "114": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 114,
+    "chunk_size": 497,
+    "text": "From2019to2022,hewasaSoftwareDevel-\noperwithastartupcompanybasedinPhilippines.\nHis research interests include machine learning\nand artificial intelligence in the domain of speech processing, automatic\nspeech recognition, text-to-speech, speaker recognition, and edge device\nprocessing.\nPETERCORCORAN(Fellow,IEEE)iscurrently\nthe Personal Chair in electronic engineering of\ntheSchoolofEngineering,UniversityofGalway\n(formerly known as the National University of MICHAEL SCHUKAT (Member,IEEE)received"
+  },
+  "115": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 115,
+    "chunk_size": 460,
+    "text": "IrelandGalway). theM.Sc.andPh.D.degreesincomputerscience\nHe was the Co-Founder of several start-up and medical informatics from the University\ncompanies,notablyFotoNation,nowtheImaging of Hildesheim, Germany, in 1994 and 2000,\nDivisionofXperiCorporation.Hehasmorethan respectively.\n600technicalpublicationsandpatents,morethan From 1994 to 2002, he worked in vari-\n100 peer-reviewed journal articles, 120 interna- ous industry positions, where he specialized in"
+  },
+  "116": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 116,
+    "chunk_size": 466,
+    "text": "tionalconferencepapers,andaco-inventorofmorethan300grantedU.S. deeplyembeddedreal-timesystemsacrossdiverse\npatents.HeiscurrentlyanIEEEFellowrecognizedforhiscontributionsto domains, such as industrial control, medical\ndigitalcameratechnologies,notablyin-cameraredeyecorrection,andfacial devices, automotive, and network storage. He is\ndetection.HehasbeenamemberoftheIEEEConsumerElectronicsSociety, currently an Associate Professor with the School of Computer Science,"
+  },
+  "117": {
+    "document_name": "Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "document_path": "data\\documents\\Joint_Speech-Text_Embeddings_for_Multitask_Speech_Processing.pdf",
+    "total_pages": 13,
+    "images_found": 29,
+    "chunk_id": 117,
+    "chunk_size": 253,
+    "text": "formorethan25years.HeistheEditor-in-ChiefandtheFoundingEditorof UniversityofGalway.HisresearchinterestsincludeAIanditsapplicationin\nIEEEConsumerElectronicsMagazine. computervision,cybersecurity,healthinformatics,andenergymanagement.\nVOLUME12,2024 145967"
+  }
+}

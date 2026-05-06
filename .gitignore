@@ -1,0 +1,140 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# IDE & Editor
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================
+# Environment & Credentials
+# ==========================================
+*.env
+*.env.local
+*.env.*.local
+.env.production.local
+.env.test.local
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ==========================================
+# Node.js & Frontend
+# ==========================================
+node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+frontend/dist/
+frontend/build/
+dist/
+
+# ==========================================
+# Python Caches & Build
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# ==========================================
+# Large Model Files (CRITICAL - DO NOT COMMIT)
+# ==========================================
+# Models folder contains downloaded AI models (~15GB+)
+# Download using: python models/model_downloader.py
+models/all-MiniLM-L6-v2/
+models/Mistral-7B-Instruct-v0.1/
+models/.hf_cache/
+
+# But keep the model downloader script and README
+!models/model_downloader.py
+!models/README.md
+
+# ==========================================
+# HuggingFace Cache & Transformers
+# ==========================================
+**/transformers_cache/
+.huggingface/
+.cache/
+*.cache
+transformers_cache/
+
+# ==========================================
+# Data Files (Documents & Embeddings)
+# ==========================================
+# Large document files and processed embeddings
+data/documents/
+data/embeddings/
+data/vector_store/
+!data/.gitkeep
+!data/documents/.gitkeep
+!data/embeddings/.gitkeep
+!data/vector_store/.gitkeep
+
+# ==========================================
+# OS & System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Development & Testing
+# ==========================================
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Backend Specific
+# ==========================================
+backend/venv/
+backend/.venv/
+backend/*.log
+backend/__pycache__/
+
+# ==========================================
+# Frontend Specific
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env.local

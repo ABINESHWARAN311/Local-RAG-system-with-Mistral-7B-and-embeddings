@@ -1,0 +1,32 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# PDF Processing
+pdfplumber
+PyPDF2
+pdf2image
+pillow
+
+# OCR
+pytesseract
+
+# Embeddings & Vector Store
+sentence-transformers==2.2.2
+faiss-cpu
+
+# LLM & NLP
+transformers>=4.57.6
+mistral-common[sentencepiece]>=1.8.5
+torch==2.1.1
+langchain
+langchain-community
+
+# Utilities
+numpy
+python-dotenv
+tqdm
+
+# Optional: Ollama integration
+requests

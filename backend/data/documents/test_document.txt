@@ -1,0 +1,11 @@
+This is a test document for the RAG system.
+
+The RAG system uses retrieval-augmented generation to answer questions based on uploaded documents.
+
+Key features:
+- Document upload and processing
+- Vector embeddings for semantic search
+- Large language model integration
+- Question answering with context
+
+This document contains information about how the system works.
